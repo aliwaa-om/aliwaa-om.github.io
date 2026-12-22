@@ -1,6 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Operation & Maintenance · AL-Iwaa</title>
-<script>location.replace('/hvac-checklist/' + location.search + location.hash);</script>
-<meta http-equiv="refresh" content="1;url=/hvac-checklist/">
-</head><body style="font-family:sans-serif;text-align:center;padding:40px"><a href="/hvac-checklist/">Operation &amp; Maintenance · التشغيل والصيانة</a></body></html>
+<script>
+/* Straight to the work order system. Old checklist links (?c= or #d=) go to the old checklist page. */
+(function () { var s = location.search, h = location.hash, old = /[?&]c=/.test(s) || /^#d=/.test(h);
+  location.replace('/hvac-checklist/' + (old ? 'checklist.html' : 'wo.html') + s + h); })();
+</script>
+<meta http-equiv="refresh" content="1;url=/hvac-checklist/wo.html">
+</head><body style="font-family:sans-serif;text-align:center;padding:40px"><a href="/hvac-checklist/wo.html">Operation &amp; Maintenance · التشغيل والصيانة</a></body></html>
